@@ -20,14 +20,14 @@
 
 ## Init Setting
 1. Install the default database, just click `Yes`
-   setting-db
-   waiting for a while
+   * setting-db
+   * waiting for a while
 2. Login screen and login as Administrator
-   login
+   * login
 3. Setting look and feel
-   look and feel
-   click save then okay
+   * look and feel
+   * click save then okay
 4. Local setting
-   language
-   currency
-   click save then okay
+   * language
+   * currency
+   * click save then okay
