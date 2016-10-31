@@ -31,3 +31,5 @@
    * language
    * currency
    * click save then okay
+5. Logout
+6. Close
