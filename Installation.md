@@ -20,13 +20,19 @@
 
 ## Init Setting
 1. Install the default database, just click `Yes`
-   * setting-db
-   * waiting for a while
-2. Login screen and login as Administrator
-   * login
+
+   ![Setting up database](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/setting-db.png)
+   
+   waiting for a while for the installation to complete
+2. Login screen and login as `Administrator`
+
+   ![Login](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/login.png)
+
 3. Setting look and feel
-   * look and feel
-   * click save then okay
+
+   ![look and feel](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/look-and-feel.png)
+   
+   click `Save` then `Okay`
 4. Local setting
    * language
    * currency
