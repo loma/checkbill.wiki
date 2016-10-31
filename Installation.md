@@ -17,3 +17,7 @@
    * To install font file, double click to open the font file and click install or
    * Copy the font file to `C:/windows/fonts`
 4. Double click on the `start.bat`
+
+## Init Setting
+1. Install the default database, just click `Yes`
+    
