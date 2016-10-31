@@ -1,1 +1,2 @@
-# Welcome to the checkbill wiki!
+# Welcome to ເຊັກບິນ
+1. How to install
