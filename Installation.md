@@ -2,7 +2,7 @@
 1. Make sure you have java >= 1.7 running, to check if you have a java running  
     * open a command prompt by press <kbd>❖ </kbd> + <kbd>R</kbd>
     * type `cmd` then <kbd>ENTER</kbd>
-    * type `java -version` it should show something similar to
+    * type `java -version` you should see something similar to
 
         ```
         java version "1.7.0_80"
