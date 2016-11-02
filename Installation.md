@@ -14,8 +14,8 @@
 
 2. Download the zip file and unzip it - [v1.0-beta](https://github.com/loma/checkbill/releases/download/v1.0-beta/checkbill-v1.0-beta.zip)
 3. Install Lao font, we are using Saysettha OT font. Font file is included in the zip file
-   * To install font file, double click to open the font file and click install or
-   * Copy the font file to `C:/windows/fonts`
+   * to install font file, double click to open the font file and click install or
+   * copy the font file to `C:/windows/fonts`
 4. Double click on the `start.bat`
 
 ## Init Setting
@@ -28,14 +28,4 @@
 
    ![Login](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/login.png)
 
-3. Setting look and feel
-
-   ![look and feel](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/look-and-feel.png)
-   
-   click `Save` then `Okay`
-4. Local setting
-   * language
-   * currency
-   * click save then okay
-5. Logout
-6. Close
+3. DONE!
