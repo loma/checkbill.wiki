@@ -1,5 +1,5 @@
-Add Category
-Add Product
-Sales
-Cash Closed
-Report
+* Add Category
+* Add Product
+* Sales
+* Cash Closed
+* Report
