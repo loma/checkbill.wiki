@@ -39,6 +39,8 @@
 
     ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/login.png)
 
-3. And it's done!
+3. And it's done! You can start using Checkbill
  
    ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/sales.png)
+
+   check out the tutorial for the [basic usage](https://github.com/loma/checkbill/wiki/Basic-Usage)
