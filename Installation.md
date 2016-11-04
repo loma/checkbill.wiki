@@ -10,7 +10,7 @@
         java HotSpot(TM) 64-Bit Server VM (build 24.80-b11, mixed mode)
         ```
 
-        You can get the latest java from this link - [jre download](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+        You can get the latest java from this link - [jre download](http://download.oracle.com/otn-pub/java/jdk/8u111-b14/jre-8u111-windows-x64.exe)
 
 2. Download the zip file and unzip it - [v1.0-beta](https://github.com/loma/checkbill/releases/download/v1.0-beta/checkbill-v1.0-beta.zip)
 3. Install Lao font, we are using Saysettha OT font. Font file is included in the zip file
