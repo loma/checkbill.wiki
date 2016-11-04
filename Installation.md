@@ -26,17 +26,19 @@
 
     ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/font.png)
 
-   * _alternatively you can copy the font file to_ `C:/windows/fonts`
+    * _alternatively you can copy the font file to_ `C:/windows/fonts`
 4. Double-click on the `checkbill-v1.0-beta.jar` to start the application
 
-## Initial Setting
+## Initial database setup
 1. Checkbill comes with default database (derby), it's not recommended to use for production
 
-   ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/init-db.png)
+    ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/init-db.png)
    
-   waiting for a while for the installation to complete
-2. Login screen and login as `Administrator`
+    ...waiting for a while for the installation to complete
+2. You should see the login screen like below, and click on `Administrator` to start
 
-   ![Login](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/login.png)
+    ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/login.png)
 
-3. DONE!
+3. And it's done!
+ 
+   ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/sales.png)
