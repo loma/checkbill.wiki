@@ -1,29 +1,38 @@
 ## How to install
 1. Make sure you have java >= 1.7 running, to check if you have a java running  
-    * open a command prompt by press <kbd>❖ </kbd> + <kbd>R</kbd>
-    * type `cmd` then <kbd>ENTER</kbd>
+    * bring up a command prompt by press <kbd>❖</kbd> + <kbd>R</kbd>, then type `cmd` then <kbd>ENTER</kbd>
+
+        ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/cmd.png)
+
     * type `java -version` you should see something similar to
-
-        ```
-        java version "1.7.0_80"
-        java(TM) SE Runtime Environment (build 1.7.0_80-b15)
-        java HotSpot(TM) 64-Bit Server VM (build 24.80-b11, mixed mode)
-        ```
-
-        You can get the latest java from this link - [64-bits download](http://download.oracle.com/otn-pub/java/jdk/8u111-b14/jre-8u111-windows-x64.exe)
         
-        If you are still using 32-bit windows, please use this link to [32-bits downlaod](http://download.oracle.com/otn-pub/java/jdk/8u111-b14/jre-8u111-windows-i586.exe)
+        ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/java.png)
 
-2. Download the zip file and unzip it - [v1.0-beta](https://github.com/loma/checkbill/releases/download/v1.0-beta/checkbill-v1.0-beta.zip)
-3. Install Lao font, we are using Saysettha OT font. Font file is included in the zip file
-   * to install font file, double click to open the font file and click install or
-   * copy the font file to `C:/windows/fonts`
-4. Double click on the `start.bat`
+       If not, you can get the latest java from this link - [64-bits](http://download.oracle.com/otn-pub/java/jdk/8u111-b14/jre-8u111-windows-x64.exe) / [32-bits](http://download.oracle.com/otn-pub/java/jdk/8u111-b14/jre-8u111-windows-i586.exe)
 
-## Init Setting
-1. Install the default database, just click `Yes`
+2. Download the zip file and unzip it - [checkbill-v1.0-beta.zip](https://github.com/loma/checkbill/releases/download/v1.0-beta/checkbill-v1.0-beta.zip)
+    
+    ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/extract.png)    
 
-   ![Setting up database](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/setting-db.png)
+    * right-click on the zip file and choose `Extract All...`
+
+    ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/extract.2.png)
+
+    * you should see files like below
+
+    ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/extract.3.png)
+3. We are using Saysettha OT font. Font file is included in the zip file
+    * to install font file, double-click to open the font file `saysettha_ot.ttf` and click `Install`
+
+    ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/font.png)
+
+   * _alternatively you can copy the font file to_ `C:/windows/fonts`
+4. Double-click on the `checkbill-v1.0-beta.jar` to start the application
+
+## Initial Setting
+1. Checkbill comes with default database (derby), it's not recommended to use for production
+
+   ![](https://dl.dropboxusercontent.com/u/14251079/checkbill-installation/init-db.png)
    
    waiting for a while for the installation to complete
 2. Login screen and login as `Administrator`
