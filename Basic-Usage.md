@@ -1,5 +1,16 @@
 * Add Category
-* Add Product
+### Add new product
+* open side menu and click on the `ສາງສິນຄ້າ`
+* click on `ສິນຄ້າ` to add a new product
+* fill in id of the product, barcode id can be the same as product id
+* file in name and choose category of the product
+* choose the tax category, there are two default tax category (exempt and standard)
+* set the price of the product, if you choose tax exempt the sale price + tax = sale price
+* then fill in the buy price
+* click save button to save the product
+* to add another new product, click on the `+` sign
+* to edit an existing product click on the product name and ‘down arraow` sign
+
 * Sales
 * Cash Closed
 * Report
