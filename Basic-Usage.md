@@ -20,6 +20,15 @@
 * to add a new category click on the `+`
 * to edit existing category click on the category name and edit
 
-* Sales
+### Sales panel
+* choose the product category, then click on the product to add to the ticket line
+* to add/remove quantity click on `+` the `-`
+* to remove the item click on the `X`
+* to edit the item such as name, price, quantity click on the `Attribute`
+* below panel is showing the status of the ticket
+* to pay the item click on `ຈ່າຍ`
+* click on note amount pay, the application will compute the changes
+* the system will prompt for the changes
+
 * Cash Closed
 * Report
