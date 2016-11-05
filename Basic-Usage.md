@@ -10,7 +10,16 @@
 * to add another new product, click on the `+` sign
 * to edit an existing product click on the product name and ‘down arraow` sign
 
-* Add Category
+### Add a new category
+* open side menu and click on the `ສາງສິນຄ້າ`
+* click on `ປະເພດສິນຄ້າ` to add a new product
+* fill in name `Drink` and click `Save`
+* to create a sub-category choose the existing category as a super category
+    e.g. create a `Soft Drink` under `Drink`
+* to hide the category, click on the `Remove`
+* to add a new category click on the `+`
+* to edit existing category click on the category name and edit
+
 * Sales
 * Cash Closed
 * Report
