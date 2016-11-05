@@ -1,4 +1,3 @@
-* Add Category
 ### Add new product
 * open side menu and click on the `ສາງສິນຄ້າ`
 * click on `ສິນຄ້າ` to add a new product
@@ -11,6 +10,7 @@
 * to add another new product, click on the `+` sign
 * to edit an existing product click on the product name and ‘down arraow` sign
 
+* Add Category
 * Sales
 * Cash Closed
 * Report
